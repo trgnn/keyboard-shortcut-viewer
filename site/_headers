@@ -1,5 +1,5 @@
 # Response headers for the KSV site on Cloudflare (static assets).
-# Same rules as site/vercel.json, which tools/serve.py still reads until the switch.
+# Also read by tools/serve.py, so local dev sends the same headers.
 
 /*
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
