@@ -1,0 +1,6 @@
+# Dev-only files and former Vercel config: not served.
+specimen.html
+specimen.js
+specimen.css
+vercel.json
+.vercelignore

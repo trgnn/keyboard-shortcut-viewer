@@ -1,0 +1,10 @@
+// Cloudflare Worker serving ksv.trognon.space: the static site in site/, no code.
+// Headers in site/_headers; dev-only files excluded by site/.assetsignore.
+// Deployed by Workers Builds on every push to main.
+{
+  "name": "keyboard-shortcut-viewer",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./site"
+  }
+}
